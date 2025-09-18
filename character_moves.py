@@ -44,14 +44,17 @@ def move_down():
 
 
 def move_left_half():
-    pass
+    global x, y
+    while x < 400:
+        x += 2
+        drawall(x, y)
 
 
 def rectangle_draw():
     #move_right_half()
-    move_up()
-    #move_left()
-    move_down()
+    #move_up()
+    move_left()
+    #move_down()
     move_left_half()
 
 

@@ -58,8 +58,14 @@ def rectangle_draw():
     move_left_half()
 
 
+def moveto_left_up():
+    pass
+
+
 def triangle_draw():
-    print('triangle draw')
+    moveto_left_up()
+    move_down()
+    move_left_half()
 
 
 def circle_draw():
@@ -67,7 +73,7 @@ def circle_draw():
 
 
 while True:
-    rectangle_draw()
+    #rectangle_draw()
     triangle_draw()
     circle_draw()
 

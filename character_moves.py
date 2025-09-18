@@ -2,7 +2,8 @@ from pico2d import *
 
 open_canvas()
 
-
+x = 400
+y = 90
 def move_half():
     pass
 

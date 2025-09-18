@@ -83,7 +83,7 @@ def circle_draw():
 
 
 while True:
-    #rectangle_draw()
+    rectangle_draw()
     triangle_draw()
     circle_draw()
 

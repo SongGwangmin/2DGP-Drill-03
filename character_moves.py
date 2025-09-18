@@ -5,10 +5,16 @@ open_canvas()
 x = 400
 y = 90
 
-def move_half():
+boy = load_image('character.png')
+grass = load_image('grass.png')
+
+def move_right_half():
     global x, y
-    for i in range(0, 200):
+    while x < 800:
         x += 2
+        clear_canvas()
+        grass.draw_now(400, 30)
+        boy.draw_now(x, y)
         delay(0.01)
 
 
@@ -24,12 +30,16 @@ def move_down():
     pass
 
 
+def move_left_half():
+    pass
+
+
 def rectangle_draw():
-    move_half()
+    move_right_half()
     move_up()
     move_left()
     move_down()
-    move_half()
+    move_left_half()
 
 
 def triangle_draw():

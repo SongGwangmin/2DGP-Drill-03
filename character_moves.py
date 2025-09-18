@@ -58,12 +58,13 @@ def rectangle_draw():
     move_left_half()
 
 
-def moveto_left_up():
+def moveto_left_up(tan):
     pass
 
 
 def triangle_draw():
-    moveto_left_up()
+    tan = (15 - x) / (560 - y)
+    moveto_left_up(tan)
     move_down()
     move_left_half()
 

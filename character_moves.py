@@ -51,10 +51,10 @@ def move_left_half():
 
 
 def rectangle_draw():
-    #move_right_half()
-    #move_up()
+    move_right_half()
+    move_up()
     move_left()
-    #move_down()
+    move_down()
     move_left_half()
 
 

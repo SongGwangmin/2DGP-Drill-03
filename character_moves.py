@@ -12,10 +12,14 @@ def move_right_half():
     global x, y
     while x < 800:
         x += 2
-        clear_canvas()
-        grass.draw_now(400, 30)
-        boy.draw_now(x, y)
-        delay(0.01)
+        drawall(x, y)
+
+
+def drawall(x, y):
+    clear_canvas()
+    grass.draw_now(400, 30)
+    boy.draw_now(x, y)
+    delay(0.01)
 
 
 def move_up():

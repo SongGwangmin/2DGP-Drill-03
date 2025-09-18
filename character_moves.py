@@ -10,7 +10,7 @@ grass = load_image('grass.png')
 
 def move_right_half():
     global x, y
-    while x < 800:
+    while x < 785:
         x += 2
         drawall(x, y)
 
@@ -42,7 +42,7 @@ def move_left_half():
 
 
 def rectangle_draw():
-    #move_right_half()
+    move_right_half()
     move_up()
     move_left()
     move_down()

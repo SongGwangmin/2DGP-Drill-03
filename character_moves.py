@@ -23,7 +23,10 @@ def drawall(x, y):
 
 
 def move_up():
-    pass
+    global x, y
+    while y < 560:
+        y += 2
+        drawall(x, y)
 
 
 def move_left():
@@ -39,7 +42,7 @@ def move_left_half():
 
 
 def rectangle_draw():
-    move_right_half()
+    #move_right_half()
     move_up()
     move_left()
     move_down()

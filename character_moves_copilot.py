@@ -78,8 +78,8 @@ def move_circle():
     draw_scene(x, y)
 
 while True:
-    #move_rectangle()
-    #move_triangle()
+    move_rectangle()
+    move_triangle()
     move_circle()
 
 close_canvas()

@@ -4,8 +4,12 @@ open_canvas()
 
 x = 400
 y = 90
+
 def move_half():
-    pass
+    global x, y
+    for i in range(0, 200):
+        x += 2
+        delay(0.01)
 
 
 def move_up():

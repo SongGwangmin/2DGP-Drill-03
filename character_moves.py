@@ -59,11 +59,15 @@ def rectangle_draw():
 
 
 def moveto_left_up(tan):
-    pass
+    global x, y
+    while 15 < x:
+        x -= 2
+        y -= 2 * tan
+        drawall(x, y)
 
 
 def triangle_draw():
-    tan = (15 - x) / (560 - y)
+    tan = (560 - y) / (15 - x)
     moveto_left_up(tan)
     move_down()
     move_left_half()

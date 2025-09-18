@@ -76,7 +76,7 @@ def triangle_draw():
 def circle_draw():
     radius = 600 / 2 - 90
     for i in range(0, 360, 2):
-        angle = (i + 270) * 3.14 / 180
+        angle = (270 - i) * 3.14 / 180
         x = 400 + radius * math.cos(angle)
         y = 300 + radius * math.sin(angle)
         drawall(x, y)

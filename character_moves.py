@@ -30,7 +30,10 @@ def move_up():
 
 
 def move_left():
-    pass
+    global x, y
+    while x > 15:
+        x -= 2
+        drawall(x, y)
 
 
 def move_down():
@@ -42,8 +45,8 @@ def move_left_half():
 
 
 def rectangle_draw():
-    move_right_half()
-    move_up()
+    #move_right_half()
+    #move_up()
     move_left()
     move_down()
     move_left_half()

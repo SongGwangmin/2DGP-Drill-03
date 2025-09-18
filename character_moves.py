@@ -3,8 +3,28 @@ from pico2d import *
 open_canvas()
 
 
+def move_half():
+    pass
+
+
+def move_up():
+    pass
+
+
+def move_left():
+    pass
+
+
+def move_down():
+    pass
+
+
 def rectangle_draw():
-    print('rectangle draw')
+    move_half()
+    move_up()
+    move_left()
+    move_down()
+    move_half()
 
 
 def triangle_draw():
@@ -19,6 +39,6 @@ while True:
     rectangle_draw()
     triangle_draw()
     circle_draw()
-    pass
+
 
 close_canvas()
